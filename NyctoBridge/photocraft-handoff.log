@@ -1,0 +1,3 @@
+2026-11-30T10:24:03.173Z INFO  [main] photocraft::app_dirs: settings directory (Platform): Some("/home/nycto_code/.config/photocraft")
+2026-11-30T10:24:03.174Z INFO  [main] photocraft: PhotoCraft 0.23.1 (45066c482, 2026-11-12), log file /home/nycto_code/.config/photocraft/logs/photocraft-29840.log
+2026-11-30T10:24:03.179Z INFO  [main] photocraft: handed 1 file(s) to the running PhotoCraft
